@@ -1,0 +1,26 @@
+.spinner {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.track {
+  opacity: 0.15;
+}
+
+.arc {
+  animation: spin 0.75s linear infinite;
+  transform-origin: center;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+}

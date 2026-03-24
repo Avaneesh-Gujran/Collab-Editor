@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "frontend", "run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "workspace-service",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "workspace-service", "run", "dev"],
+      "port": 3001
+    },
+    {
+      "name": "auth-service",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "auth-service", "run", "dev"],
+      "port": 3002
+    },
+    {
+      "name": "collab-service",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd collab-service && COLLAB_SERVICE_TOKEN=coedit-collab-secret go run ."],
+      "port": 3003
+    }
+  ]
+}
